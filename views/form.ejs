@@ -1,0 +1,70 @@
+<%- include("layout", { body: `
+  <div class="card shadow-soft">
+    <div class="card-body">
+      <h2 class="h4 mb-3">Search with Server-Rendered Form</h2>
+      <form action="/search" method="POST" class="row g-3">
+        <div class="col-sm-2">
+          <label class="form-label">Page</label>
+          <input type="number" class="form-control" name="page" value="1" min="1" required>
+          <div class="form-text">Start at 1</div>
+        </div>
+        <div class="col-sm-3">
+          <label class="form-label">Per Page</label>
+          <input type="number" class="form-control" name="perPage" value="5" min="1" max="100" required>
+          <div class="form-text">Max 100</div>
+        </div>
+        <div class="col-sm-4">
+          <label class="form-label">Borough <span class="text-muted">(optional)</span></label>
+          <input type="text" class="form-control" name="borough" placeholder="e.g., Bronx">
+        </div>
+        <div class="col-sm-3 align-self-end">
+          <button type="submit" class="btn btn-primary">Search</button>
+          <a href="/browse" class="btn btn-outline-secondary">JS Browser</a>
+        </div>
+      </form>
+    </div>
+  </div>
+` }) %>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <%- include("layout", { body: `
+  <div class="card shadow-sm">
+    <div class="card-body">
+      <h2 class="h4 mb-3">Search with Server-Rendered Form</h2>
+      <form action="/search" method="POST" class="row g-3">
+        <div class="col-sm-2">
+          <label class="form-label">Page</label>
+          <input type="number" class="form-control" name="page" value="1" min="1" required>
+        </div>
+        <div class="col-sm-3">
+          <label class="form-label">Per Page</label>
+          <input type="number" class="form-control" name="perPage" value="5" min="1" max="100" required>
+        </div>
+        <div class="col-sm-4">
+          <label class="form-label">Borough <span class="text-muted">(optional)</span></label>
+          <input type="text" class="form-control" name="borough" placeholder="eg. Bronx">
+        </div>
+        <div class="col-sm-3 align-self-end">
+          <button type="submit" class="btn btn-primary">Search</button>
+          <a href="/browse" class="btn btn-outline-secondary">JS Browser</a>
+        </div>
+      </form>
+    </div>
+  </div>
+` }) %> -->
